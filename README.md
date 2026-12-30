@@ -12,6 +12,7 @@ The building above is an 8086 with its lid off. Each room is something I work on
 <table>
 <tr><td><b>Awards</b></td><td>Second Prize at the Huawei ICT Competition Global Final, after first place in Argentina and in Latin America and the Caribbean</td></tr>
 <tr><td><b>Research</b></td><td>Three grants since 2024 and three papers on measuring rice grains</td></tr>
+<tr><td><b>Teaching</b></td><td>Student teaching assistant (ayudante de segunda) in Computer Architecture at UTN Resistencia</td></tr>
 <tr><td><b>Now</b></td><td>Cotton seeds at CInApTIC, LockIT! as my final degree project, and Nodux</td></tr>
 <tr><td><b>Languages</b></td><td>Mostly Python and TypeScript, from the numerical core to the interface</td></tr>
 </table>
@@ -90,7 +91,9 @@ The frame above goes through all three steps. It sways the way Nodux calculates 
   <img src="assets/course-en-light.svg" width="840" alt="A computer as a five-storey building with people at work. The bit has 14 topics, the gate 13, the processor 42, the program 7 and the outside world 13. A signal climbs from the first floor to the last, and the lamps on the ground floor spell MATEO in ASCII">
 </picture>
 
-[**arquitectura-utnfrre.vercel.app**](https://arquitectura-utnfrre.vercel.app) takes the Computer Architecture notes from UTN Resistencia and turns them into a site where every topic can be tried out. You read how a function is simplified and, on the same page, touch the Karnaugh map and watch the expression change.
+I'm a student teaching assistant in Computer Architecture at UTN Resistencia, and that is why I built [**arquitectura-utnfrre.vercel.app**](https://arquitectura-utnfrre.vercel.app). It is a personal project, not affiliated with the university.
+
+It takes the course notes and turns them into a site where every topic can be tried out. You read how a function is simplified and, on the same page, touch the Karnaugh map and watch the expression change.
 
 It goes from the bit to the peripherals, with 89 topics and 77 simulators. It is free, it is in Spanish, and there is nothing to install. These are good places to start:
 

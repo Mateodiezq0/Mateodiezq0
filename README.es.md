@@ -12,6 +12,7 @@ El edificio de arriba es un 8086 sin la tapa. Cada sala es algo en lo que trabaj
 <table>
 <tr><td><b>Premios</b></td><td>Second Prize en la final global de la Huawei ICT Competition, después del primer puesto en Argentina y en Latinoamérica y el Caribe</td></tr>
 <tr><td><b>Investigación</b></td><td>Tres becas desde 2024 y tres papers sobre medición de granos de arroz</td></tr>
+<tr><td><b>Docencia</b></td><td>Ayudante de segunda en la cátedra de Arquitectura de Computadoras de la UTN Resistencia</td></tr>
 <tr><td><b>Ahora</b></td><td>Semillas de algodón en el CInApTIC, LockIT! como proyecto final de carrera, y Nodux</td></tr>
 <tr><td><b>Lenguajes</b></td><td>Sobre todo Python y TypeScript, desde el núcleo numérico hasta la interfaz</td></tr>
 </table>
@@ -90,7 +91,9 @@ El pórtico de arriba pasa por los tres pasos. Se deforma como lo calcula Nodux,
   <img src="assets/course-es-light.svg" width="840" alt="Una computadora como un edificio de cinco pisos con gente trabajando. El bit tiene 14 temas, la compuerta 13, el procesador 42, el programa 7 y el mundo de afuera 13. Una señal sube desde el primer piso hasta el último, y las lámparas de la planta baja escriben MATEO en ASCII">
 </picture>
 
-[**arquitectura-utnfrre.vercel.app**](https://arquitectura-utnfrre.vercel.app) lleva los apuntes de Arquitectura de Computadoras de la UTN Resistencia a un sitio donde cada tema se puede probar. Leés cómo se simplifica una función y, en la misma página, tocás el mapa de Karnaugh y ves cambiar la expresión.
+Soy ayudante de segunda en la cátedra de Arquitectura de Computadoras de la UTN Resistencia, y por eso hice [**arquitectura-utnfrre.vercel.app**](https://arquitectura-utnfrre.vercel.app). Es un proyecto personal, sin afiliación con la universidad.
+
+Lleva los apuntes de la materia a un sitio donde cada tema se puede probar. Leés cómo se simplifica una función y, en la misma página, tocás el mapa de Karnaugh y ves cambiar la expresión.
 
 Va del bit a los periféricos, con 89 temas y 77 simuladores. Es gratis y no hay que instalar nada. Por acá conviene empezar:
 
